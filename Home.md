@@ -56,14 +56,14 @@ Only report part was made by myself (and it's so complicated).
 
 | Index           | Function           | Comments                               |
 |-----------------|:-------------------|:---------------------------------------|
-| Node Count      |Node(Nuron)Count    |about from 10 to 1000                   |
+| Node Count      |Node(Nuron)Count    |param:par_hidden:about from 10 to 1000                   |
 | Activation Func |Activate function   |Sigmoid , ReLU and so on (can set in AutoEncoder.py) |
-| Batch Size      |Lerning size at the same time|it must Multiple of 10         |
-| Noise Ratio     | -                  |about from 0 to 0.9, recommend 0.3 to 0.4 |
-| Epoch Limit     |Specify Epoch up to |about from 2\*\*1 to 2\*\*15                |
-| DropOut         |perform the drop-out  Ratio|abount from 0 to 0.9                    |
-| Train Shuffle   |Shuffle order when lern|not Impliment yet                       |
-| W untied        |Weight untied or not|True:untied, False:tied                 |
+| Batch Size      |Lerning size at the same time|param:par_batch_size:it must Multiple of 10         |
+| Noise Ratio     | -                  |param:par_noise:about from 0 to 0.9, recommend 0.3 to 0.4 |
+| Epoch Limit     |Specify Epoch up to |param:par_epoch:about from 2\*\*1 to 2\*\*15                |
+| DropOut         |perform the drop-out  Ratio|param:par_dropout:abount from 0 to 0.9                    |
+| Train Shuffle   |Shuffle order when lern|param:par_train_shuffle:not Impliment yet                       |
+| W untied        |Weight untied or not|param:par_untied:True:untied, False:tied                 |
 | Alpha Ratio     |Leaning Ratio to  Update Weight | Fit Value to each Activation Function.(This value set by Activation Func in this program.)|
 | Beta Ratio      |sparse regularize Ratio|not Impliment yet.                      |
 | Nomalization    |-                   |not Impliment yet. |
@@ -75,7 +75,7 @@ Only report part was made by myself (and it's so complicated).
 | DateTime        |Experiment datetime |Experiment start datetime               |
 | FrameWork       |use framework Name or not|:None only now                     |
 | GPU/GPU         |-                   |put your favorite string (not auto-check)|
-| Note            |-                   |Comment to Experiment(can set after experiment)|
+| Note            |-                   |func:.set_note(Note):Comment to Experiment(can set after experiment)|
 
 ###2. Lerning Term index and Range of W Weigth
 
