@@ -84,7 +84,7 @@ Only report part was made by myself (and it's so complicated).
 | Period          |MilseStone of Experiment|Period is each 2\*\*n on Epoch. about "n" is from 4 to 14. An intermediate situation save and report on each Period. Epoch=2\*\*(Period -1)|
 | (epoch)         |report Epoch count |Learn thinning by Train SubScale parameter. Then "1 epoch" does not mean to learn all of the data.|
 | Wmax            |max range of Hidden Layer W |maximum value of the hidden layer W to be displayed on the right-hand side of this index|
-|mean             |mean of Hidden Layer W |It should almost from zero to 1.0, but there is also a case that will rapidly shift from zero when there is an error in the algorithm.|
+|mean             |mean of Hidden Layer W |It should almost from -1.0 to 1.0, but there is also a case that will rapidly shift from zero when there is an error in the algorithm.|
 |Wmin             |min of Hidden Layer W |maximum value of the hidden layer W to be displayed on the right-hand side of this index|
 
 ###3. W Weight Range（Display Range Graph）
