@@ -19,7 +19,7 @@ Only report part was made by myself (and it's so complicated).
   1. This program not use "Deep Learning FrameWork".
   1. This program operates comfortable alone CPU (not require GPU).
     (This program will give priority to speed, it has been at the expense of accuracy.)
-  1. The experimental results are reported in simple format with matplotlib.
+  1. The experimental results are reported in the simple format with matplotlib.
   1. We can improve this program easily because it's a very simple.
   1. Example program encode/decode MNIST data, but core autoencoder class can use any purpose.
 
