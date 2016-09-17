@@ -24,8 +24,8 @@ Only report part was made by myself (and it's so complicated).
   1. Example program encode/decode MNIST data, but core autoencoder class can use any purpose.
 
 ## Requirement
-  * This program work at python 2 and 3.
-  * I checked on Python 2.1.7 and 3.5.2.
+  * This program work at python 2 ~~and 3~~. under checking for python 3
+  * I checked on Python 2.1.7 ~~and 3.5.2~~.
 
   libraly is following
  * numpy 1.11.1
