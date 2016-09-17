@@ -40,7 +40,7 @@ Only report part was made by myself (and it's so complicated).
 ## Usage
     python  Experiment.py
 
-  or run on Jupyter or Python IDE
+  or run on Jupyter or Python IDE.
   This program has not main() because I often execute this program on Jupyter Notebook.
   Jupyter Notebook is very convenient to experiment or have a try.
 
