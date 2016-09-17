@@ -45,7 +45,7 @@ Only report part was made by myself (and it's so complicated).
   Jupyter Notebook is very convenient to experiment or have a try.
 
   Prease run Experiment.py program, and it's prepare MNIST DATA and learn them and 
-  save result data, save report image and show report of results on your display.
+  save the results data, save the report image and show report of results on your display.
 
 ## Parameters and Report
 ### 0.Report Image
