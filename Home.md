@@ -3,7 +3,7 @@ AutoEncoder
 
 ##Overview
 
-This is a simple AutoEncoder program without using "Deep Lerning FrameWork". 
+This is a simple AutoEncoder program without using "Deep Learning FrameWork". 
 (But use only sklearn to get MNIST DATA.)
 
 I'm studying autoencoder program in python since July 2016.
@@ -16,7 +16,7 @@ Only report part was made by myself (and it's so complicated).
 
 ## Description
 
-  1. This program not use "Deep Lerning FrameWork".
+  1. This program not use "Deep Learning FrameWork".
   1. This program operates comfortable alone CPU (not require GPU).
     (This program will give priority to speed, it has been at the expense of accuracy.)
   1. The experimental results are reported in simple format with matplotlib.
@@ -44,7 +44,7 @@ Only report part was made by myself (and it's so complicated).
   This program has not main() because I often execute this program on Jupyter Notebook.
   Jupyter Notebook is very convenient to experiment or have a try.
 
-  Prease run Experiment.py program, and it's prepare MNIST DATA and lern them and 
+  Prease run Experiment.py program, and it's prepare MNIST DATA and learn them and 
   save result data, save report image and show report results on your display.
 
 ## Parameters and Report
@@ -58,18 +58,18 @@ Only report part was made by myself (and it's so complicated).
 |-----------------|:-------------------|:---------------------------------------|
 | Node Count      |Node(Nuron)Count    |param:par_hidden:about from 10 to 1000                   |
 | Activation Func |Activate function   |Sigmoid , ReLU and so on (can set in AutoEncoder.py) |
-| Batch Size      |Lerning size at the same time|param:par_batch_size:it must Multiple of 10         |
+| Batch Size      |Learning size at the same time|param:par_batch_size:it must Multiple of 10         |
 | Noise Ratio     | -                  |param:par_noise:about from 0 to 0.9, recommend 0.3 to 0.4 |
 | Epoch Limit     |Specify Epoch up to |param:par_epoch:about from 2\*\*1 to 2\*\*15                |
 | DropOut         |perform the drop-out  Ratio|param:par_dropout:abount from 0 to 0.9                    |
-| Train Shuffle   |Shuffle order when lern|param:par_train_shuffle:not Impliment yet                       |
+| Train Shuffle   |Shuffle order when learn|param:par_train_shuffle:not Impliment yet                       |
 | W untied        |Weight untied or not|param:par_untied:True:untied, False:tied                 |
 | Alpha Ratio     |Leaning Ratio to  Update Weight | Fit Value to each Activation Function.(This value set by Activation Func in this program.)|
 | Beta Ratio      |sparse regularize Ratio|not Impliment yet.                      |
 | Nomalization    |-                   |not Impliment yet. |
 | Whitening       |Auto or ZCA or PCA  Whitening |not Impliment yet. |
-| Train SubScale  |thinning of lerning |about from 6000 to 1. Larger as giving priority to speed and losing the accuracy. 1000 Epoch and 1/1000 subscale are almost Real 1 Epoch. recommend from 100 to 1000|
-| W Transport     |Report the way to W initialize|Use Lerned Weight for initialWeight or not |
+| Train SubScale  |thinning of learning |about from 6000 to 1. Larger as giving priority to speed and losing the accuracy. 1000 Epoch and 1/1000 subscale are almost Real 1 Epoch. recommend from 100 to 1000|
+| W Transport     |Report the way to W initialize|Use Learned Weight for initialWeight or not |
 | Optimizer       |-                   |not Impliment yet. SGD(stochastic gradient descent) only now         |
 | Resercher       |-                   |Set your name                           |
 | DateTime        |Experiment datetime |Experiment start datetime               |
@@ -77,12 +77,12 @@ Only report part was made by myself (and it's so complicated).
 | GPU/GPU         |-                   |put your favorite string (not auto-check)|
 | Note            |-                   |func:.set_note(Note):Comment to Experiment(can set after experiment)|
 
-###2. Lerning Term index and Range of W Weigth
+###2. Learning Term index and Range of W Weigth
 
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
 | Period          |MilseStone of Experiment|Period is each 2\*\*n on Epoch. about "n" is from 4 to 14. An intermediate situation save and report on each Period. Epoch=2\*\*(Period -1)|
-| (epoch)         |report Epoch count |Lern thinning by Train SubScale parameter. Then "1 epoch" does not mean to learn all of the data.|
+| (epoch)         |report Epoch count |Learn thinning by Train SubScale parameter. Then "1 epoch" does not mean to learn all of the data.|
 | Wmax            |max range of Hidden Layer W |maximum value of the hidden layer W to be displayed on the right-hand side of this index|
 |mean             |mean of Hidden Layer W |It should almost from zero to 1.0, but there is also a case that will rapidly shift from zero when there is an error in the algorithm.|
 |Wmin             |min of Hidden Layer W |maximum value of the hidden layer W to be displayed on the right-hand side of this index|
@@ -91,7 +91,7 @@ Only report part was made by myself (and it's so complicated).
  
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
-|W Range          |Graph of W Range   |to display max, mean, min by Error-Bar graph. Since the range of the vertical scale  is common, you can check changing (growing weight) of lerning|
+|W Range          |Graph of W Range   |to display max, mean, min by Error-Bar graph. Since the range of the vertical scale  is common, you can check changing (growing weight) of learning|
  
 ###4. W Weight (Display Gray Image)
 
@@ -113,8 +113,8 @@ Only report part was made by myself (and it's so complicated).
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
 | Time(sec)       |Execute time in Period.|for example Value of Period11 is Execute time from Epoch513 to Epoch1024|
-| Wgain           |W entropy gain|Sum of Entropy gain of W Weight(from init befor to lerned after)|
-| Cost            |Error between Original data and Decode data |I call it "cost" that the diffence of Original image and Decode image. Because I lerned "Neural Networks and Deep Learning" online book written by Michael Nielsen. He calls it the "Cost". |
+| Wgain           |W entropy gain|Sum of Entropy gain of W Weight(from init befor to learned after)|
+| Cost            |Error between Original data and Decode data |I call it "cost" that the diffence of Original image and Decode image. Because I learned "Neural Networks and Deep Learning" online book written by Michael Nielsen. He calls it the "Cost". |
 | Img-diff        |the difference between Original and Decode|The value is square root of sum of each dot difference(that's the 256 gray scale)|
 | dx-ent.         |Entropy diff of after decode from before encode|There is no probably strict. may be|
  
@@ -122,7 +122,7 @@ Only report part was made by myself (and it's so complicated).
 
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
-| x_hat of Sample MNIST DATA & calibration|Display gray image|calculated When report x_hat image using lerned W Weight|
+| x_hat of Sample MNIST DATA & calibration|Display gray image|calculated When report x_hat image using learned W Weight|
  
 ###8. Decode display for zero and mean
 
@@ -141,7 +141,7 @@ Only report part was made by myself (and it's so complicated).
 
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
-| Y training data |traning image      |same as X usually.But it can be different from X when W is untied, and lern more flexible(It is a neural network of just one layer.)|
+| Y training data |traning image      |same as X usually.But it can be different from X when W is untied, and learn more flexible(It is a neural network of just one layer.)|
 
 ###11. Cost function and Entropy Diff Graph
 
@@ -164,7 +164,7 @@ Only report part was made by myself (and it's so complicated).
 ###14. Footer Information
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
-|Total Training time(sec)|the time from training start to finish lerning|It does not have time are included to create a report.|
+|Total Training time(sec)|the time from training start to finish learning|It does not have time are included to create a report.|
 |W Entropy gain   |toral entropy gain form start|same as the last Term Wgain|
 |Sparse simple Ratio(%)|How much sparse|(total square root of sum of abs(f(Wx+b) / max of f(Wx+b)) / count of W) * 100|
 |Last Entropy Diff|Entropy diff of after decode from before encode|same as the last Term dx-ent.|
