@@ -6,12 +6,12 @@ AutoEncoder
 This is a simple AutoEncoder program without using "Deep Learning FrameWork". 
 (But use only sklearn to get MNIST DATA.)
 
-I'm studying autoencoder program in python since July 2016.
+I've been studying an autoencoder program in python since July 2016. 
 I wanted to create a program that does not use a deep learning framework. 
 Because using the framework, we will not know the internal operation.
 I wanted to do a variety of experiments in this program.
 
-This program was created to cut and paste from meny tutorials and samples.
+This program was created to cut and paste from many tutorials and samples.
 Only report part was made by myself (and it's so complicated).
 
 ## Description
@@ -44,7 +44,7 @@ Only report part was made by myself (and it's so complicated).
   This program has not main() because I often execute this program on Jupyter Notebook.
   Jupyter Notebook is very convenient to experiment or have a try.
 
-  Prease run Experiment.py program, and it's prepare MNIST DATA and learn them and 
+  Please run Experiment.py program, and it's prepared MNIST DATA and learn them and 
   save the results data, save the report image and show report of results on your display.
 
 ## Parameters and Report
@@ -61,27 +61,27 @@ Only report part was made by myself (and it's so complicated).
 | Batch Size      |Learning size at the same time|param:par_batch_size:it must be Multiple of 10         |
 | Noise Ratio     | -                  |param:par_noise:about from 0 to 0.9, recommend 0.3 to 0.4 |
 | Epoch Limit     |Specify Epoch up to |param:par_epoch:about from 2\*\*1 to 2\*\*15                |
-| DropOut         |perform the drop-out  Ratio|param:par_dropout:abount from 0 to 0.9                    |
-| Train Shuffle   |Shuffle order when learn|param:par_train_shuffle:not Impliment yet                       |
+| DropOut         |perform the drop-out  Ratio|param:par_dropout:about from 0 to 0.9                    |
+| Train Shuffle   |Shuffle order when learn|param:par_train_shuffle:not implimented yet                       |
 | W untied        |Weight untied or not|param:par_untied:True:untied, False:tied                 |
 | Alpha Ratio     |Leaning Ratio to  Update Weight | Fit Value to each Activation Function.(This value set by Activation Func in this program.)|
-| Beta Ratio      |sparse regularize Ratio|not Impliment yet.                      |
-| Nomalization    |-                   |not Impliment yet. |
-| Whitening       |Auto or ZCA or PCA  Whitening |not Impliment yet. |
-| Train SubScale  |thinning of learning |about from 6000 to 1. Larger as giving priority to speed and losing the accuracy. 1000 Epoch and 1/1000 subscale are almost Real 1 Epoch. recommend from 100 to 1000|
-| W Transport     |Report the way to W initialize|Use Learned Weight for initialWeight or not |
-| Optimizer       |-                   |not Impliment yet. SGD(stochastic gradient descent) only now         |
-| Resercher       |-                   |Set your name                           |
+| Beta Ratio      |sparse regularize Ratio|not implimented yet.                      |
+| Normalization    |-                   |not implimented yet. |
+| Whitening       |Auto or ZCA or PCA  Whitening |not implimented yet. |
+| Train SubScale  |thinning of learning |about from 6000 to 1. Larger as giving priority to speed and losing the accuracy. 1000 Epoch and 1/1000 subscale are almost Real 1 Epoch. Recommend from 100 to 1000|
+| W Transport     |Report the way to W initialize|Use Learned Weight for initialized or not |
+| Optimizer       |-                   |not implimented yet. SGD(stochastic gradient descent) only now         |
+| Researcher      |-                   |Set your name                           |
 | DateTime        |Experiment datetime |Experiment start datetime               |
-| FrameWork       |use framework Name or not|:None only now                     |
+| Framework       |use framework Name or not|:None only now                     |
 | GPU/GPU         |-                   |put your favorite string (not auto-check)|
-| Note            |-                   |func:.set_note(Note):Comment to Experiment(can set after experiment)|
+| Note            |-                   |func:.set_note(Note):Comment to Experiment(can set after the experiment)|
 
 ###2. Learning Term index and Range of W Weigth
 
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
-| Period          |MilseStone of Experiment|Period is each 2\*\*n on Epoch. about "n" is from 4 to 14. An intermediate situation save and report on each Period. Epoch=2\*\*(Period -1)|
+| Period          |MilseStone of Experiment|Period is each 2\*\*n on Epoch. About "n" is from 4 to 14. An intermediate situation saves and report on each Period. Epoch=2\*\*(Period -1)|
 | (epoch)         |report Epoch count |Learn thinning by Train SubScale parameter. Then "1 epoch" does not mean to learn all of the data.|
 | Wmax            |max range of Hidden Layer W |maximum value of the hidden layer W to be displayed on the right-hand side of this index|
 |mean             |mean of Hidden Layer W |It should almost from -1.0 to 1.0, but there is also a case that will rapidly shift from zero when there is an error in the algorithm.|
@@ -104,9 +104,9 @@ Only report part was made by myself (and it's so complicated).
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
 | b range         |Graph of b Range   |to display bias b Error-Bar graph. Only selected 10 b values plot of left-hand side W belogs to. You can see all b values plot on No.12 Area Graph.|
-| bmax            |max vale of b in all Node|-|
-| mean            |mean of b in all Node |-|
-| bmin            |min vale of b in all Node|-|
+| bmax            |max value of b in all Nodes|-|
+| mean            |mean of b in all Nodes |-|
+| bmin            |min value of b in all Nodes|-|
 
 ###6. processing time, Weight gain, and ealuation of decode image 
 
@@ -147,28 +147,28 @@ Only report part was made by myself (and it's so complicated).
 
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
-|Cost Fig.        |cost and entropy Graph|cost graph is Left side axis. horiz axix is Epoch Count. And entrpy-difference(decode data from training data) of each digit image is Right side axis.|
+|Cost Fig.        |cost and entropy Graph|Cost graph use Left side axis. The horizontal axis is Epoch Count. And entrpy-difference(decode data from training data) of each digit image use Right side axis.|
 
 ###12. W Weight Range and Bias b plot Graph
 
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
-|Last W Range Fig.|W Range of All Node|Red Error bar is W Weight Graph, and axis is left side.Horizontal axis is Node Number.|
-|last b Bios Fig. |b value of All Node|Blue dot is Bias b plot, and axis is right side.|
+|Last W Range Fig.|W Range of all Nodes|Red Error bar is W Weight Graph, and the axis is left side.Horizontal axis is Node Number.|
+|last b Bios Fig. |b value of all Nodes|Blue dot is Bias b plot, and the axis is right side.|
 
 ###13. Encode value of selected MNIST sample (from 0 to 9 and Summary)
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
-|Last Z=f(Wx+b) Range Fig.|encode vale of sample data and sum of them by each node|It was plotted by shifting the axis of the vertical.|
+|Last Z=f(Wx+b) Range Fig.|encode value of sample data and sum of them by each node|It was plotted by shifting the axis of the vertical.|
 
 ###14. Footer Information
 | Index           | Function          | Comments                               |
 |-----------------|:------------------|:---------------------------------------|
 |Total Training time(sec)|the time from training start to finish learning|It does not have time are included to create a report.|
-|W Entropy gain   |toral entropy gain form start|same as the last Term Wgain|
-|Sparse simple Ratio(%)|How much sparse|(total square root of sum of abs(f(Wx+b) / max of f(Wx+b)) / count of W) * 100|
+|W Entropy gain   |total entropy gain form start|same as the last Term Wgain|
+|Sparse Simple Ratio(%)|How much sparse|(total square root of sum of abs(f(Wx+b) / max of f(Wx+b)) / count of W) * 100|
 |Last Entropy Diff|Entropy diff of after decode from before encode|same as the last Term dx-ent.|
-|W Region         |How much features are localized|In somehow feeling|
+|W Region         |How meny features are localized|In somehow feeling|
 |W Var            |variance of W Weight|varience of Last Hidden Layer(W Weight)|
 |Img Diff         |the difference between Original and Decode|same as the last Term Img-diff|
 
