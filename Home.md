@@ -58,7 +58,7 @@ Only report part was made by myself (and it's so complicated).
 |-----------------|:-------------------|:---------------------------------------|
 | Node Count      |Node(Nuron)Count    |param:par_hidden:about from 10 to 1000                   |
 | Activation Func |Activate function   |Sigmoid , ReLU and so on (can set in AutoEncoder.py) |
-| Batch Size      |Learning size at the same time|param:par_batch_size:it must Multiple of 10         |
+| Batch Size      |Learning size at the same time|param:par_batch_size:it must be Multiple of 10         |
 | Noise Ratio     | -                  |param:par_noise:about from 0 to 0.9, recommend 0.3 to 0.4 |
 | Epoch Limit     |Specify Epoch up to |param:par_epoch:about from 2\*\*1 to 2\*\*15                |
 | DropOut         |perform the drop-out  Ratio|param:par_dropout:abount from 0 to 0.9                    |
